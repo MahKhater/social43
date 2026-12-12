@@ -34,7 +34,7 @@ def login():
         student_phone = request.form.get("phone")
         device_id = request.headers.get("User-Agent")
 
-          approved_phones = ["0545494472","0510870096","01090172774","01290075604","01026239293","01221581154","01105291191"]
+        approved_phones = ["0545494472","0510870096","01090172774","01290075604","01026239293","01221581154","01105291191"]
         
         if student_phone not in approved_phones:
             return "عذراً، هذا الرقم غير مشترك أو لم يتم تفعيل الاشتراك بعد. تواصل مع الإدارة على الواتساب 01221581154."
